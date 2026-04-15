@@ -1,0 +1,103 @@
+.ap-page {
+  min-height: 100vh;
+  background: #f5f0e8;
+  padding: 120px 20px;
+  font-family: 'Nunito', sans-serif;
+}
+
+.ap-container {
+  max-width: 700px;
+  margin: auto;
+  background: #fffdf7;
+  padding: 40px;
+  border-radius: 16px;
+  border: 1px solid #e8e0d0;
+  box-shadow: 0 6px 20px rgba(61,47,31,0.08);
+}
+
+/* Header */
+.ap-header {
+  margin-bottom: 30px;
+}
+
+.ap-tag {
+  background: #6b723f;
+  color: #fff;
+  font-size: 0.7rem;
+  padding: 4px 12px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.ap-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 2rem;
+  color: #3d2f1f;
+}
+
+.ap-title span {
+  font-style: italic;
+  color: #8b7355;
+}
+
+/* Form */
+.ap-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.ap-row {
+  display: flex;
+  gap: 16px;
+}
+
+.ap-field {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.ap-field label {
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: #7a6a55;
+}
+
+.ap-field input,
+.ap-field select {
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #e0d8c8;
+  background: #faf7f2;
+}
+
+/* Checkbox */
+.ap-checkbox {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  background: #faf7f2;
+  padding: 10px;
+  border-radius: 8px;
+}
+
+/* Button */
+.ap-btn-primary {
+  background: #8b7355;
+  color: #fff;
+  border: none;
+  border-radius: 999px;
+  padding: 14px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.ap-btn-primary:hover {
+  background: #6b723f;
+}
+
+.ap-actions {
+  margin-top: 10px;
+}
